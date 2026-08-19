@@ -3,7 +3,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Sarthak Jain | AI/ML Portfolio",
-    page_icon="🌐",
+    page_icon="🚀",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -171,9 +171,18 @@ st.markdown("""
 
 
 with st.sidebar:
-    photo_path = Path(__file__).parent / "photo-000.jpg"
-    if photo_path.exists():
-        st.image(str(photo_path), width=170)
+    # Try multiple photo names so it works on Streamlit Cloud
+    base = Path(__file__).parent
+    photo = None
+    for name in ["profile.jpg", "photo-000.jpg", "photo.jpg", "image.jpg"]:
+        p = base / name
+        if p.exists():
+            photo = p
+            break
+    if photo:
+        st.image(str(photo), width=170)
+    else:
+        st.markdown("### 👨‍💻")
 
     st.markdown("## Sarthak Jain")
     st.caption("B.Tech CSE (AI-IBM) · 2023–2027")

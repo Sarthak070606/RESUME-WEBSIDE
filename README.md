@@ -1,37 +1,46 @@
 # Sarthak Jain — AI/ML Portfolio
 
-A beautiful, modern portfolio web application built with **Python + Streamlit**.
+Beautiful portfolio website built with Python + Streamlit.
 
-## ✨ Features
-- Dark modern UI designed to impress recruiters
-- Complete skills showcase (Languages, ML, DL, NLP, CV, Backend)
-- Featured projects with **Live Demo** links
-- Education & Certifications
-- Contact section with direct links
-
-## 🚀 Run Locally
+## Run Locally
 
 ```bash
-cd portfolio_app
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then open: http://localhost:8501
+## Deploy on Streamlit Cloud (Important)
 
-## 🌐 Deploy (Free)
+1. Create a **new GitHub repository**
+2. Upload **all files** from this folder:
+   - `app.py`
+   - `profile.jpg`   ← photo (must be included)
+   - `photo-000.jpg`
+   - `Sarthak_Jain_Resume.pdf`
+   - `Sarthak_Jain_Resume_Beautiful.pdf`
+   - `requirements.txt`
+   - `README.md`
+3. Go to https://share.streamlit.io
+4. Click **New app**
+5. Select your repository
+6. Main file path: `app.py`
+7. Click **Deploy**
 
-1. Push this folder to a GitHub repository
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Connect your repo → Deploy
+### Why photo may not show
+- Photo file was not uploaded to GitHub
+- Wrong file name
+- File is inside a subfolder
 
-## 📁 Structure
+Make sure `profile.jpg` is in the **same folder** as `app.py` on GitHub.
+
+## Files
 ```
 portfolio_app/
 ├── app.py
-├── requirements.txt
+├── profile.jpg
 ├── photo-000.jpg
+├── Sarthak_Jain_Resume.pdf
+├── Sarthak_Jain_Resume_Beautiful.pdf
+├── requirements.txt
 └── README.md
 ```
-
-Built by **Sarthak Jain** · github.com/Sarthak070606
