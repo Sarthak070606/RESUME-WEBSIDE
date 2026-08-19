@@ -3,7 +3,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Sarthak Jain | AI/ML Portfolio",
-    page_icon="🚀",
+    page_icon="🌐",
     layout="wide",
     initial_sidebar_state="expanded",
 )
