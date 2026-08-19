@@ -20,7 +20,7 @@ streamlit run app.py
    - `Sarthak_Jain_Resume_Beautiful.pdf`
    - `requirements.txt`
    - `README.md`
-3. Go to https://share.streamlit.io
+3. Go to [https://share.streamlit.io](https://resume-webside-jp2jaaq794nofyojkfpe9d.streamlit.app/)
 4. Click **New app**
 5. Select your repository
 6. Main file path: `app.py`
